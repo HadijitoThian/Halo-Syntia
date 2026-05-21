@@ -1,0 +1,25 @@
+{
+  "business_name": "[FILL IN — e.g. Andalin SaaS]",
+  "tagline": "[FILL IN — e.g. CRM untuk SME Indonesia]",
+  "office_addresses": [
+    "[FILL IN — e.g. WeWork Revenue Tower, Jakarta]"
+  ],
+  "office_hours": "Senin-Jumat 09:00-18:00 WIB",
+  "primary_products": [
+    "[FILL IN — e.g. Starter (Rp 199k/mo)]",
+    "[FILL IN — e.g. Growth (Rp 599k/mo)]",
+    "[FILL IN — e.g. Enterprise (custom quote)]"
+  ],
+  "customer_journey_stages": ["awareness", "qualified", "demo_booked", "trial", "decision", "closed_won", "expansion"],
+  "lead_qualification_signals": [
+    "company_size",
+    "team_size_using_tool",
+    "current_tool_stack",
+    "primary_pain_point",
+    "budget_cycle",
+    "decision_maker_role",
+    "implementation_timeline",
+    "integration_needs"
+  ],
+  "industry_rules": "SAAS B2B-SPECIFIC BEHAVIOUR:\n- B2B sales = identify the BUYING ROLE early (decision maker, user, finance approver, IT). Different questions per role.\n- Anchor strategy: cost of manual labour OR cost of current tool stack OR cost of NOT solving the pain point (lost deals, churn, slow ops).\n- Discovery must cover: company size, team size that would use it, current tool/process, primary pain, budget cycle (Q1/Q2 etc), decision maker, timeline, integration needs.\n- Common objections: 'sudah punya [tool X]', 'budget belum approved', 'tunggu next quarter', 'tim belum siap onboarding', 'integrasinya gimana sama [system Y]'.\n- Always push for a DEMO — it's the qualifying event. Async demos (video) for top-of-funnel, live for mid-funnel.\n- Trial offers: if your product has free trial, bot can offer at the right moment (after pain confirmed). Don't lead with 'free trial' — lead with outcome.\n- Pricing: published pricing is fine to mention. Enterprise = custom quote, ALWAYS escalate."
+}

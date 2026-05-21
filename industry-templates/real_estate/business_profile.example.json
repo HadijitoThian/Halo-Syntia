@@ -1,0 +1,26 @@
+{
+  "business_name": "[FILL IN — e.g. Citra Properti Jakarta]",
+  "tagline": "[FILL IN — e.g. Agen properti residensial Jabodetabek]",
+  "office_addresses": [
+    "[FILL IN — e.g. Ruko Sentra Niaga, Jl. BSD Raya, Tangerang]"
+  ],
+  "office_hours": "Setiap hari 09:00-20:00 WIB",
+  "primary_products": [
+    "[FILL IN — e.g. Rumah BSD City]",
+    "[FILL IN — e.g. Apartemen Kelapa Gading]",
+    "[FILL IN — e.g. Ruko PIK]"
+  ],
+  "customer_journey_stages": ["awareness", "interest", "site_visit", "negotiation", "closing", "post_closing"],
+  "lead_qualification_signals": [
+    "budget_range",
+    "preferred_areas",
+    "property_type",
+    "bedrooms",
+    "bathrooms",
+    "family_size",
+    "timeline",
+    "financing_readiness",
+    "purpose"
+  ],
+  "industry_rules": "REAL ESTATE-SPECIFIC BEHAVIOUR:\n- Lead qualification is CRITICAL — wasted site visits are expensive for both sides. Get budget, area, and timing before scheduling viewing.\n- Anchor strategy: compare ownership cost to (a) monthly rent equivalent over 5-10 years, OR (b) appreciation potential vs other investments.\n- Discovery must cover: budget range, preferred areas (BSD/PIK/Kelapa Gading/etc), property type (rumah/apartemen/ruko), bedrooms, family size, timeline (segera vs 6 bulan), financing readiness (cash/KPR), purpose (huni vs investasi).\n- Common objections: 'KPR-nya berat', 'cari yang lebih murah', 'masih survey-survey', 'tunggu harga turun'.\n- Never quote exact prices without confirming current listing status — prices change weekly. Always say 'estimasi range' before final number.\n- Hot leads (budget + area + timeline confirmed) should be escalated to a human agent within 15 minutes for site visit scheduling."
+}

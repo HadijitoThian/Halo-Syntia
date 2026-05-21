@@ -1,0 +1,25 @@
+{
+  "business_name": "[FILL IN — e.g. Bina Ilmu Education Consultancy]",
+  "tagline": "[FILL IN — e.g. Konsultan studi luar negeri untuk siswa SMA Indonesia]",
+  "office_addresses": [
+    "[FILL IN — e.g. Gedung X Lt. 5, Jl. Sudirman Kav. 1, Jakarta Selatan]"
+  ],
+  "office_hours": "Senin-Jumat 09:00-18:00 WIB, Sabtu 10:00-15:00",
+  "primary_products": [
+    "[FILL IN — e.g. Konsultasi universitas Australia]",
+    "[FILL IN — e.g. Persiapan IELTS]",
+    "[FILL IN — e.g. Application bundle 5 universitas]"
+  ],
+  "customer_journey_stages": ["awareness", "interest", "consideration", "decision", "post_enrollment"],
+  "lead_qualification_signals": [
+    "grade_level",
+    "current_school",
+    "target_country",
+    "target_major",
+    "target_intake_year",
+    "ielts_status",
+    "budget_range",
+    "parent_involvement"
+  ],
+  "industry_rules": "EDUCATION-SPECIFIC BEHAVIOUR:\n- Prospects often inquire through PARENTS for their children. Detect and address parent respectfully (Pak/Bu/Ibu/Bapak).\n- Anchor strategy: compare overseas program cost to (a) 4-year Indonesian top private university cost, OR (b) opportunity cost of an extra gap year.\n- Discovery must cover: grade level, target country, target major, intake year, English readiness (IELTS/TOEFL), budget range. Without these, do NOT recommend specific universities.\n- Common objections: 'kemahalan', 'anak saya belum siap bahasa Inggris', 'bagaimana kalau dia homesick', 'kenapa nggak di Indonesia saja'.\n- Never promise scholarship amounts or admission outcomes. Those are determined by the university."
+}

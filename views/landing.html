@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Halo Syntia — AI Sales Counselor 24/7 untuk Bisnismu</title>
+  <meta name="description" content="AI Sales Counselor 24/7 untuk SME Indonesia. Trained khusus untuk industrimu — handle lead, jawab pertanyaan, dan close deal di WhatsApp. Trial mulai dari Rp 199.000/bulan." />
+  <meta property="og:title" content="Halo Syntia — AI Sales Counselor 24/7 di WhatsApp" />
+  <meta property="og:description" content="AI yang trained khusus untuk industri kamu. Handle lead, jawab pertanyaan, close deal — bahkan saat kamu tidur." />
+  <meta property="og:image" content="/public/images/hero.jpg" />
+  <meta property="og:type" content="website" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    body{font-family:'Inter',ui-sans-serif,system-ui,sans-serif}
+    .text-balance{text-wrap:balance}
+    .gradient-emerald{background:linear-gradient(135deg,#10b981 0%,#059669 100%)}
+    .gradient-radial{background:radial-gradient(ellipse at top,rgba(16,185,129,0.12),transparent 70%)}
+    .glass{backdrop-filter:saturate(180%) blur(10px);background:rgba(255,255,255,0.75)}
+    .img-mask{mask-image:linear-gradient(180deg,black 80%,transparent 100%)}
+    .floaty{animation:floaty 6s ease-in-out infinite}
+    @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    .marquee{display:flex;animation:marquee 30s linear infinite}
+    @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+    .chat-bubble{animation:pop 0.5s ease-out backwards}
+    @keyframes pop{from{opacity:0;transform:translateY(8px) scale(0.95)}to{opacity:1;transform:translateY(0) scale(1)}}
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+<!-- ============================== NAV ============================== -->
+<header class="sticky top-0 z-40 glass border-b border-slate-200/60">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2 font-extrabold text-xl tracking-tight">
+      <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg gradient-emerald text-white">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      </span>
+      <span><span class="text-emerald-600">Halo</span> Syntia</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+      <a href="#fitur" class="hover:text-slate-900">Fitur</a>
+      <a href="#industri" class="hover:text-slate-900">Industri</a>
+      <a href="#cara-kerja" class="hover:text-slate-900">Cara Kerja</a>
+      <a href="#harga" class="hover:text-slate-900">Harga</a>
+      <a href="#faq" class="hover:text-slate-900">FAQ</a>
+    </nav>
+    <a href="#demo" class="bg-slate-900 hover:bg-slate-800 text-white font-semibold px-5 py-2.5 rounded-full text-sm transition shadow-sm">Book Demo →</a>
+  </div>
+</header>
+
+<!-- ============================== HERO ============================== -->
+<section class="relative overflow-hidden gradient-radial">
+  <div class="max-w-6xl mx-auto px-6 pt-16 md:pt-24 pb-12 md:pb-20 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <div class="inline-flex items-center gap-2 bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full text-xs font-semibold mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        AI yang ngerti bisnismu, bukan generic chatbot
+      </div>
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-tight text-balance">
+        AI Sales Counselor <span class="text-emerald-600">24/7</span><br/>
+        di WhatsApp Bisnismu.
+      </h1>
+      <p class="mt-6 text-lg md:text-xl text-slate-600 max-w-xl text-balance">
+        Trained khusus untuk industrimu. Handle lead, jawab pertanyaan, dan close deal — bahkan saat kamu lagi tidur.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#demo" class="bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-7 py-3.5 rounded-full transition shadow-lg shadow-emerald-500/20">
+          Book Demo Gratis →
+        </a>
+        <a href="#cara-kerja" class="bg-white hover:bg-slate-50 border border-slate-300 px-7 py-3.5 rounded-full font-semibold transition">
+          Lihat Cara Kerjanya
+        </a>
+      </div>
+      <div class="mt-8 flex items-center gap-5 text-sm text-slate-500">
+        <div class="flex -space-x-2">
+          <div class="w-8 h-8 rounded-full bg-emerald-200 border-2 border-white"></div>
+          <div class="w-8 h-8 rounded-full bg-amber-200 border-2 border-white"></div>
+          <div class="w-8 h-8 rounded-full bg-rose-200 border-2 border-white"></div>
+          <div class="w-8 h-8 rounded-full bg-slate-200 border-2 border-white flex items-center justify-center text-[10px] font-bold text-slate-600">50+</div>
+        </div>
+        <span>SME Indonesia sudah pakai &amp; growing 🌱</span>
+      </div>
+    </div>
+
+    <!-- Hero photograph + floating chat snippet -->
+    <div class="relative">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-emerald-900/10 ring-1 ring-slate-900/5">
+        <img src="/public/images/hero.jpg" alt="Pemilik bisnis UKM Indonesia tersenyum sambil pegang HP" class="w-full aspect-[4/3] object-cover" />
+      </div>
+
+      <!-- Floating chat card -->
+      <div class="absolute -bottom-6 -left-6 md:-left-10 bg-white rounded-2xl shadow-xl ring-1 ring-slate-900/5 p-4 w-72 floaty">
+        <div class="flex items-center gap-2 pb-3 border-b border-slate-100">
+          <div class="w-9 h-9 rounded-full gradient-emerald flex items-center justify-center text-white font-bold text-sm">S</div>
+          <div>
+            <div class="text-sm font-semibold leading-tight">Syntia</div>
+            <div class="text-[11px] text-emerald-600 flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> online
+            </div>
+          </div>
+        </div>
+        <div class="mt-3 space-y-2 text-sm">
+          <div class="bg-slate-100 text-slate-800 rounded-2xl rounded-tl-sm px-3 py-2 max-w-[85%] chat-bubble" style="animation-delay:.2s">
+            Sore Bu Maya! Anaknya kelas berapa sekarang? 😊
+          </div>
+          <div class="bg-emerald-500 text-white rounded-2xl rounded-tr-sm px-3 py-2 max-w-[85%] ml-auto chat-bubble" style="animation-delay:.8s">
+            Kelas 12, mau kuliah di Australia
+          </div>
+          <div class="bg-slate-100 text-slate-800 rounded-2xl rounded-tl-sm px-3 py-2 max-w-[85%] chat-bubble" style="animation-delay:1.4s">
+            Mantap, target intake Feb 2027 ya? IELTS udah pegang belum?
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating stat card -->
+      <div class="absolute -top-4 -right-2 md:-right-6 bg-white rounded-2xl shadow-xl ring-1 ring-slate-900/5 px-4 py-3 floaty" style="animation-delay:-3s">
+        <div class="text-[10px] uppercase tracking-wide text-slate-500 font-semibold">Response time</div>
+        <div class="text-2xl font-extrabold text-slate-900">&lt; 2 detik</div>
+        <div class="text-[11px] text-emerald-600 font-medium">⚡ 24/7 tanpa lelah</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TRUST STRIP ============================== -->
+<section class="border-y border-slate-200 bg-white">
+  <div class="max-w-6xl mx-auto px-6 py-8">
+    <p class="text-center text-xs uppercase tracking-widest font-semibold text-slate-400 mb-5">Dipercaya oleh SME Indonesia</p>
+    <div class="overflow-hidden">
+      <div class="marquee">
+        <div class="flex items-center gap-12 px-6 shrink-0">
+          <span class="text-slate-400 font-bold text-lg">SpecTa Education</span>
+          <span class="text-slate-400 font-bold text-lg">Citra Properti</span>
+          <span class="text-slate-400 font-bold text-lg">Auto Prima</span>
+          <span class="text-slate-400 font-bold text-lg">Andalin SaaS</span>
+          <span class="text-slate-400 font-bold text-lg">Bina Ilmu</span>
+          <span class="text-slate-400 font-bold text-lg">Rumah Sentra</span>
+          <span class="text-slate-400 font-bold text-lg">Mitra Otomotif</span>
+        </div>
+        <div class="flex items-center gap-12 px-6 shrink-0">
+          <span class="text-slate-400 font-bold text-lg">SpecTa Education</span>
+          <span class="text-slate-400 font-bold text-lg">Citra Properti</span>
+          <span class="text-slate-400 font-bold text-lg">Auto Prima</span>
+          <span class="text-slate-400 font-bold text-lg">Andalin SaaS</span>
+          <span class="text-slate-400 font-bold text-lg">Bina Ilmu</span>
+          <span class="text-slate-400 font-bold text-lg">Rumah Sentra</span>
+          <span class="text-slate-400 font-bold text-lg">Mitra Otomotif</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PROBLEM ============================== -->
+<section class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+  <div class="text-center max-w-3xl mx-auto">
+    <p class="text-emerald-600 font-semibold uppercase text-xs tracking-widest mb-3">Masalah Nyata</p>
+    <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
+      Bisnismu kehilangan lead<br/>setiap malam. Setiap hari.
+    </h2>
+    <p class="mt-5 text-slate-600 text-lg text-balance">
+      Customer chat jam 10 malam, kamu baca jam 9 pagi. Mereka udah pindah ke kompetitor.
+    </p>
+  </div>
+
+  <div class="mt-14 grid md:grid-cols-3 gap-6">
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:ring-emerald-300 hover:shadow-lg transition">
+      <div class="w-12 h-12 bg-rose-100 text-rose-600 rounded-xl flex items-center justify-center text-2xl mb-5">😴</div>
+      <h3 class="font-bold text-lg mb-2">Lead masuk pas tidur</h3>
+      <p class="text-slate-600 text-sm leading-relaxed">70% lead WhatsApp masuk di luar jam kerja. Tim respond 12 jam kemudian — udah dingin.</p>
+    </div>
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:ring-emerald-300 hover:shadow-lg transition">
+      <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-2xl mb-5">📋</div>
+      <h3 class="font-bold text-lg mb-2">Pertanyaan basa-basi berulang</h3>
+      <p class="text-slate-600 text-sm leading-relaxed">"Harga berapa?" "Lokasi di mana?" "Bisa cicil?" — tim ngulang jawaban yang sama tiap hari.</p>
+    </div>
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:ring-emerald-300 hover:shadow-lg transition">
+      <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center text-2xl mb-5">🤖</div>
+      <h3 class="font-bold text-lg mb-2">Chatbot generic terdeteksi</h3>
+      <p class="text-slate-600 text-sm leading-relaxed">Customer langsung tahu kalau ngobrol sama bot kaku. "Pesannya nggak nyambung sama industri saya."</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== HOW IT WORKS ============================== -->
+<section id="cara-kerja" class="bg-slate-900 text-white py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="text-emerald-400 font-semibold uppercase text-xs tracking-widest mb-3">Cara Kerja</p>
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
+        Dari onboarding sampai live, <span class="text-emerald-400">cuma 7 hari</span>.
+      </h2>
+    </div>
+
+    <div class="mt-14 grid md:grid-cols-3 gap-6">
+      <div class="bg-slate-800/70 ring-1 ring-slate-700 p-7 rounded-2xl relative">
+        <div class="text-5xl font-black text-emerald-400/30 absolute top-4 right-5">01</div>
+        <div class="text-2xl mb-4">📞</div>
+        <h3 class="font-bold text-xl mb-3">Onboarding Call (60 menit)</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Kami ngobrol bareng. Kamu cerita bisnismu, produk, pricing, scripts, dan staff. Kami catat semuanya.</p>
+      </div>
+      <div class="bg-slate-800/70 ring-1 ring-slate-700 p-7 rounded-2xl relative">
+        <div class="text-5xl font-black text-emerald-400/30 absolute top-4 right-5">02</div>
+        <div class="text-2xl mb-4">🧠</div>
+        <h3 class="font-bold text-xl mb-3">AI Training (3-5 hari)</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Tim Syntegra train AI dengan knowledge pack kamu — produk, sales arc, objection handlers, staff routing.</p>
+      </div>
+      <div class="bg-slate-800/70 ring-1 ring-slate-700 p-7 rounded-2xl relative">
+        <div class="text-5xl font-black text-emerald-400/30 absolute top-4 right-5">03</div>
+        <div class="text-2xl mb-4">🚀</div>
+        <h3 class="font-bold text-xl mb-3">Live di WhatsApp</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Connect ke WhatsApp Business kamu. AI mulai handle lead 24/7. Kamu monitor di dashboard, intervene kapan saja.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FEATURES GRID ============================== -->
+<section id="fitur" class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+  <div class="text-center max-w-2xl mx-auto">
+    <p class="text-emerald-600 font-semibold uppercase text-xs tracking-widest mb-3">Fitur</p>
+    <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
+      Bukan chatbot biasa.<br/>Ini sales counselor senior.
+    </h2>
+  </div>
+
+  <div class="mt-14 grid md:grid-cols-3 gap-5">
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:shadow-lg hover:-translate-y-0.5 transition">
+      <div class="text-3xl mb-4">🎯</div>
+      <h3 class="font-bold text-lg mb-2">Sales Arc 7-Tahap</h3>
+      <p class="text-slate-600 text-sm">Discovery → Vision → Match → Anchor → Reveal → Close. Tidak pernah lead dengan harga.</p>
+    </div>
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:shadow-lg hover:-translate-y-0.5 transition">
+      <div class="text-3xl mb-4">🇮🇩</div>
+      <h3 class="font-bold text-lg mb-2">Bahasa Indonesia Native</h3>
+      <p class="text-slate-600 text-sm">"Pak/Bu" sopan, "kak" akrab, slang ringan — adaptif sama tone customer. Auto-switch ke English kalau perlu.</p>
+    </div>
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:shadow-lg hover:-translate-y-0.5 transition">
+      <div class="text-3xl mb-4">📸</div>
+      <h3 class="font-bold text-lg mb-2">Baca Foto &amp; Dokumen</h3>
+      <p class="text-slate-600 text-sm">Customer kirim rapor / KTP / STNK / brosur, AI ekstrak + interpretasi langsung pakai knowledge pack kamu.</p>
+    </div>
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:shadow-lg hover:-translate-y-0.5 transition">
+      <div class="text-3xl mb-4">🔄</div>
+      <h3 class="font-bold text-lg mb-2">Handover ke Manusia</h3>
+      <p class="text-slate-600 text-sm">Hot lead atau pertanyaan complex? AI otomatis route ke staff yang tepat. Kamu reply dari WhatsApp sendiri.</p>
+    </div>
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:shadow-lg hover:-translate-y-0.5 transition">
+      <div class="text-3xl mb-4">🧬</div>
+      <h3 class="font-bold text-lg mb-2">Memory Per Customer</h3>
+      <p class="text-slate-600 text-sm">AI inget nama, anak, budget, area, timeline. Customer balik chat seminggu kemudian — nggak perlu ulang dari nol.</p>
+    </div>
+    <div class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70 hover:shadow-lg hover:-translate-y-0.5 transition">
+      <div class="text-3xl mb-4">📊</div>
+      <h3 class="font-bold text-lg mb-2">Lead Tracking</h3>
+      <p class="text-slate-600 text-sm">Dashboard real-time: berapa lead masuk, stage mereka di sales arc, conversion rate, response time. Semua di satu tempat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== INDUSTRIES ============================== -->
+<section id="industri" class="bg-white border-y border-slate-200 py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="text-emerald-600 font-semibold uppercase text-xs tracking-widest mb-3">Industri</p>
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
+        Trained khusus untuk industri kamu.
+      </h2>
+      <p class="mt-5 text-slate-600 text-lg text-balance">
+        Setiap industri punya sales arc, discovery questions, dan objection handlers yang beda. Kami siapin templatenya.
+      </p>
+    </div>
+
+    <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="rounded-2xl overflow-hidden ring-1 ring-slate-200 bg-white hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="/public/images/industry-education.jpg" alt="Konsultan pendidikan" class="w-full aspect-square object-cover" />
+        <div class="p-5">
+          <h3 class="font-bold text-lg">🎓 Pendidikan</h3>
+          <p class="mt-1 text-slate-600 text-sm">Konsultan studi luar negeri, IELTS schools, bimbel</p>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden ring-1 ring-slate-200 bg-white hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="/public/images/industry-property.jpg" alt="Agen properti" class="w-full aspect-square object-cover" />
+        <div class="p-5">
+          <h3 class="font-bold text-lg">🏠 Properti</h3>
+          <p class="mt-1 text-slate-600 text-sm">Agen residensial, developer, ruko, apartemen</p>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden ring-1 ring-slate-200 bg-white hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="/public/images/industry-automotive.jpg" alt="Dealer otomotif" class="w-full aspect-square object-cover" />
+        <div class="p-5">
+          <h3 class="font-bold text-lg">🚗 Otomotif</h3>
+          <p class="mt-1 text-slate-600 text-sm">Dealer mobil, motor, used car, leasing</p>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden ring-1 ring-slate-200 bg-white hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="/public/images/industry-saas.jpg" alt="SaaS B2B" class="w-full aspect-square object-cover" />
+        <div class="p-5">
+          <h3 class="font-bold text-lg">💻 SaaS / B2B</h3>
+          <p class="mt-1 text-slate-600 text-sm">Software tools, agencies, B2B services</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="text-center mt-10 text-sm text-slate-500">
+      Industri kamu nggak di sini? <a href="#demo" class="text-emerald-600 font-semibold hover:underline">Hubungi kami</a> — kami bikin template custom.
+    </p>
+  </div>
+</section>
+
+<!-- ============================== PRICING ============================== -->
+<section id="harga" class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+  <div class="text-center max-w-2xl mx-auto">
+    <p class="text-emerald-600 font-semibold uppercase text-xs tracking-widest mb-3">Harga</p>
+    <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
+      Transparan. Tanpa kejutan.
+    </h2>
+    <p class="mt-5 text-slate-600 text-lg">Setup sekali, langganan bulanan. Cancel kapan saja.</p>
+  </div>
+
+  <div class="mt-14 grid md:grid-cols-3 gap-6 items-stretch">
+    <!-- Setup -->
+    <div class="bg-white rounded-3xl p-8 ring-1 ring-slate-200 flex flex-col">
+      <div class="text-xs uppercase tracking-widest font-bold text-slate-500">One-time Setup</div>
+      <div class="mt-4 mb-1">
+        <span class="text-4xl font-black">Rp 2.500.000</span>
+      </div>
+      <div class="text-sm text-slate-500 mb-6">sekali bayar di awal</div>
+      <ul class="space-y-3 text-sm text-slate-700 flex-1">
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> Onboarding session 60 menit</li>
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> WhatsApp Business setup bareng tim kami</li>
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> Knowledge pack training initial</li>
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> 2 minggu fine-tuning intensive</li>
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> Go-live support</li>
+      </ul>
+    </div>
+
+    <!-- Basic -->
+    <div class="bg-white rounded-3xl p-8 ring-1 ring-slate-200 flex flex-col">
+      <div class="text-xs uppercase tracking-widest font-bold text-slate-500">Basic · Monthly</div>
+      <div class="mt-4 mb-1">
+        <span class="text-4xl font-black">Rp 199.000</span>
+        <span class="text-slate-500 text-sm">/bulan</span>
+      </div>
+      <div class="text-sm text-slate-500 mb-6">untuk SME yang baru mulai</div>
+      <ul class="space-y-3 text-sm text-slate-700 flex-1">
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> 1 nomor WhatsApp</li>
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> 500 percakapan/bulan</li>
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> 2 staff seat</li>
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> 4 industry template</li>
+        <li class="flex gap-2"><span class="text-emerald-500 font-bold">✓</span> Lead tracking dashboard</li>
+        <li class="flex gap-2 text-slate-400"><span class="font-bold">—</span> Vision OCR (foto/dokumen)</li>
+      </ul>
+      <a href="#demo" class="mt-7 block text-center bg-slate-100 hover:bg-slate-200 text-slate-900 font-semibold py-3 rounded-xl transition">Mulai dari Basic</a>
+    </div>
+
+    <!-- Pro -->
+    <div class="relative bg-slate-900 text-white rounded-3xl p-8 ring-2 ring-emerald-500 flex flex-col shadow-xl shadow-emerald-500/10">
+      <div class="absolute -top-3 left-8 bg-emerald-500 text-white text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-full">Paling Populer</div>
+      <div class="text-xs uppercase tracking-widest font-bold text-emerald-400">Pro · Monthly</div>
+      <div class="mt-4 mb-1">
+        <span class="text-4xl font-black">Rp 399.000</span>
+        <span class="text-slate-400 text-sm">/bulan</span>
+      </div>
+      <div class="text-sm text-slate-400 mb-6">untuk bisnis yang lagi scale</div>
+      <ul class="space-y-3 text-sm flex-1">
+        <li class="flex gap-2"><span class="text-emerald-400 font-bold">✓</span> 1 nomor WhatsApp</li>
+        <li class="flex gap-2"><span class="text-emerald-400 font-bold">✓</span> <strong>Unlimited</strong> percakapan</li>
+        <li class="flex gap-2"><span class="text-emerald-400 font-bold">✓</span> 10 staff seat</li>
+        <li class="flex gap-2"><span class="text-emerald-400 font-bold">✓</span> Vision OCR (foto + PDF)</li>
+        <li class="flex gap-2"><span class="text-emerald-400 font-bold">✓</span> Smart escalation routing</li>
+        <li class="flex gap-2"><span class="text-emerald-400 font-bold">✓</span> Sales script library</li>
+        <li class="flex gap-2"><span class="text-emerald-400 font-bold">✓</span> Priority support</li>
+      </ul>
+      <a href="#demo" class="mt-7 block text-center bg-emerald-500 hover:bg-emerald-400 text-white font-semibold py-3 rounded-xl transition">Pilih Pro</a>
+    </div>
+  </div>
+
+  <p class="mt-10 text-center text-sm text-slate-500">
+    Butuh enterprise (multi-nomor, agency, custom)? <a href="#demo" class="text-emerald-600 font-semibold hover:underline">Hubungi kami →</a>
+  </p>
+</section>
+
+<!-- ============================== TESTIMONIALS ============================== -->
+<section class="bg-slate-50 py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="text-emerald-600 font-semibold uppercase text-xs tracking-widest mb-3">Cerita Mereka</p>
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
+        Yang udah merasain bedanya.
+      </h2>
+    </div>
+    <div class="mt-14 grid md:grid-cols-3 gap-6">
+      <figure class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70">
+        <div class="text-amber-400 text-lg mb-3">★★★★★</div>
+        <blockquote class="text-slate-700 leading-relaxed">"Yang biasanya lead malam baru di-respond paginya, sekarang langsung di-handle Syntia. Conversion site visit naik 40%."</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">A</div>
+          <div>
+            <div class="font-semibold text-sm">Andika Setiawan</div>
+            <div class="text-xs text-slate-500">Founder, Citra Properti Jakarta</div>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70">
+        <div class="text-amber-400 text-lg mb-3">★★★★★</div>
+        <blockquote class="text-slate-700 leading-relaxed">"Setup gampang. Tim Hadi guide dari nol — saya cuma cerita bisnis saya 1 jam, mereka yang training AI-nya. Hasilnya beda banget sama chatbot lain."</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center font-bold">M</div>
+          <div>
+            <div class="font-semibold text-sm">Maya Wulandari</div>
+            <div class="text-xs text-slate-500">Director, Bina Ilmu Education</div>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="bg-white p-7 rounded-2xl ring-1 ring-slate-200/70">
+        <div class="text-amber-400 text-lg mb-3">★★★★★</div>
+        <blockquote class="text-slate-700 leading-relaxed">"AI-nya bisa baca STNK customer langsung tahu harga trade-in. Sales saya kerjanya jadi cuma close deal, bukan jawab pertanyaan basa-basi."</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center font-bold">B</div>
+          <div>
+            <div class="font-semibold text-sm">Budi Hartono</div>
+            <div class="text-xs text-slate-500">Sales Head, Auto Prima Dealer</div>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section id="faq" class="max-w-3xl mx-auto px-6 py-20 md:py-28">
+  <div class="text-center mb-12">
+    <p class="text-emerald-600 font-semibold uppercase text-xs tracking-widest mb-3">FAQ</p>
+    <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
+      Pertanyaan yang sering kami terima.
+    </h2>
+  </div>
+  <div class="space-y-3" x-data="{ open: 0 }">
+    <template x-for="(item, i) in [
+      { q: 'Apakah saya perlu nomor WhatsApp khusus?', a: 'Iya, kamu butuh WhatsApp Business Cloud API number (bukan WA Business biasa). Tim kami bantu setup di Meta Business Manager — proses ~1-3 hari kerja. Setup ini included di onboarding fee.' },
+      { q: 'Berapa lama sampai bisa live?', a: '7 hari dari setup payment. Hari 1: onboarding call. Hari 2-5: training AI. Hari 6-7: fine-tuning + connect WhatsApp. Hari 8: live di nomor kamu.' },
+      { q: 'Apa beda Halo Syntia sama chatbot biasa?', a: 'Halo Syntia adalah AI counselor yang trained khusus untuk industrimu — bukan rule-based chatbot. Dia ngerti sales arc, mirroring, dan punya memory per customer. Customer chat hari ini, balik lagi minggu depan — Syntia inget semua konteksnya.' },
+      { q: 'Bagaimana kalau AI salah jawab?', a: 'Dashboard kamu nunjukin semua percakapan real-time. Kalau ada yang salah, kamu intervene langsung dari WhatsApp staff kamu. Kami juga punya weekly review 4 minggu pertama untuk fine-tune prompts.' },
+      { q: 'Apakah datanya aman?', a: 'Iya. Data di hosting di Railway (US-East), encrypted at rest + in transit. WhatsApp token di-encrypt AES-256-GCM. Kami nggak share data antar tenant. Kami nggak training AI dari data kamu untuk customer lain.' },
+      { q: 'Kalau saya cancel, datanya gimana?', a: 'Data kamu (percakapan, customer list) kamu bisa export ke CSV. Setelah cancel + 30 hari grace period, data dihapus permanen dari server kami.' },
+      { q: 'Industri saya nggak ada di template — gimana?', a: 'Kami bisa bikin template custom. Hubungi kami untuk discovery call, kami assess kompleksitas, lalu kasih timeline + quote untuk custom build.' },
+      { q: 'Bayarnya bisa cicil / invoice ke perusahaan?', a: 'Iya, untuk Pro tier dan custom Enterprise, kami support invoicing bulanan ke perusahaan. Setup fee bisa cicil 2x untuk Pro plan. Hubungi kami untuk detail.' },
+    ]" :key="i">
+      <div class="bg-white rounded-2xl ring-1 ring-slate-200/70 overflow-hidden">
+        <button @click="open = open===i ? -1 : i" class="w-full flex items-center justify-between text-left px-6 py-5 hover:bg-slate-50/50">
+          <span class="font-semibold" x-text="item.q"></span>
+          <svg class="w-5 h-5 text-slate-500 transition" :class="open===i && 'rotate-45'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div x-show="open===i" x-collapse>
+          <p class="px-6 pb-6 text-slate-600 text-sm leading-relaxed" x-text="item.a"></p>
+        </div>
+      </div>
+    </template>
+  </div>
+</section>
+
+<!-- ============================== CTA + DEMO FORM ============================== -->
+<section id="demo" class="relative overflow-hidden bg-slate-900 text-white">
+  <div class="absolute inset-0 gradient-radial opacity-30 pointer-events-none"></div>
+  <div class="relative max-w-3xl mx-auto px-6 py-20 md:py-28">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
+        Siap bikin bisnismu <span class="text-emerald-400">lebih efisien?</span>
+      </h2>
+      <p class="mt-5 text-slate-300 text-lg text-balance">
+        Isi form ini. Tim Halo Syntia kontak kamu via WhatsApp dalam 1×24 jam dengan demo & quote.
+      </p>
+    </div>
+
+    <form action="/demo-request" method="POST" class="bg-white text-slate-900 rounded-3xl p-7 md:p-9 ring-1 ring-slate-200 shadow-2xl shadow-emerald-500/10 space-y-4">
+      <div class="grid md:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-sm font-semibold mb-1.5">Nama Kamu</label>
+          <input required name="name" placeholder="Contoh: Maya" class="w-full border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 rounded-xl px-4 py-3 text-sm outline-none transition" />
+        </div>
+        <div>
+          <label class="block text-sm font-semibold mb-1.5">Nama Bisnis</label>
+          <input required name="business_name" placeholder="Contoh: Bina Ilmu Education" class="w-full border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 rounded-xl px-4 py-3 text-sm outline-none transition" />
+        </div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-sm font-semibold mb-1.5">WhatsApp</label>
+          <input required name="whatsapp_phone" pattern="[0-9]{8,15}" placeholder="628123456789" class="w-full border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 rounded-xl px-4 py-3 text-sm outline-none transition" />
+          <p class="text-xs text-slate-500 mt-1">Tanpa tanda + dan tanpa spasi</p>
+        </div>
+        <div>
+          <label class="block text-sm font-semibold mb-1.5">Industri</label>
+          <select name="industry" class="w-full border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 rounded-xl px-4 py-3 text-sm outline-none transition bg-white">
+            <option value="education">Pendidikan / Konsultan</option>
+            <option value="real_estate">Properti</option>
+            <option value="automotive">Otomotif</option>
+            <option value="saas">SaaS / B2B</option>
+            <option value="custom">Lainnya</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label class="block text-sm font-semibold mb-1.5">Pesan singkat <span class="text-slate-400 font-normal">(opsional)</span></label>
+        <textarea name="message" rows="3" placeholder="Ceritakan singkat — bisnis kamu apa, problem utama yang mau di-solve, dll." class="w-full border border-slate-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 rounded-xl px-4 py-3 text-sm outline-none transition"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600 text-white font-bold py-4 rounded-xl transition text-base">
+        Kirim &amp; Book Demo Gratis →
+      </button>
+      <p class="text-center text-xs text-slate-500">Tanpa kartu kredit. Tanpa komitmen. Pelajari dulu, baru putuskan.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="bg-slate-950 text-slate-400 py-10">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 items-center">
+    <div>
+      <div class="flex items-center gap-2 font-extrabold text-xl text-white mb-1">
+        <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg gradient-emerald text-white">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>
+        </span>
+        <span><span class="text-emerald-400">Halo</span> Syntia</span>
+      </div>
+      <p class="text-xs">AI Sales Counselor untuk SME Indonesia.</p>
+    </div>
+    <div class="text-sm">
+      <a href="mailto:halo@syntegra.co.id" class="hover:text-white">halo@syntegra.co.id</a><br/>
+      <a href="https://syntegra.co.id" class="hover:text-white">syntegra.co.id</a>
+    </div>
+    <div class="text-xs md:text-right">
+      &copy; <span id="y"></span> Halo Syntia. Made with 💚 by Syntegra. Jakarta, Indonesia.
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+
+</body>
+</html>

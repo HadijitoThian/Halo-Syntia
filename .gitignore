@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+.vercel
+.DS_Store
+.claude/
+
+# Internal build spec — contains personal contact info + strategic notes.
+# Remove this line if you intend to publish it.
+MASTER_PROMPT.md
+*.log
+npm-debug.log*
+.idea/
+.vscode/
+dist/
+build/
+coverage/
+.cache/
+tmp/
+*.swp

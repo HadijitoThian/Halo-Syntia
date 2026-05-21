@@ -1,0 +1,26 @@
+{
+  "business_name": "[FILL IN — e.g. Auto Prima Dealer]",
+  "tagline": "[FILL IN — e.g. Authorized dealer Toyota Jakarta]",
+  "office_addresses": [
+    "[FILL IN — e.g. Showroom Sudirman, Jakarta Selatan]"
+  ],
+  "office_hours": "Senin-Sabtu 08:00-20:00, Minggu 09:00-17:00 WIB",
+  "primary_products": [
+    "[FILL IN — e.g. Toyota Avanza]",
+    "[FILL IN — e.g. Toyota Innova Zenix]",
+    "[FILL IN — e.g. Toyota Fortuner]"
+  ],
+  "customer_journey_stages": ["awareness", "consideration", "test_drive", "negotiation", "closing", "post_purchase"],
+  "lead_qualification_signals": [
+    "preferred_brand",
+    "preferred_model",
+    "budget_range",
+    "financing_path",
+    "current_car",
+    "family_size",
+    "primary_use_case",
+    "timeline",
+    "trade_in_interest"
+  ],
+  "industry_rules": "AUTOMOTIVE-SPECIFIC BEHAVIOUR:\n- Customers comparing 2-3 brands is normal. Don't trash competitors — focus on YOUR strengths (after-sales, resale value, fuel efficiency, comfort).\n- Anchor strategy: total cost of ownership over 5 years (purchase + fuel + service + depreciation) vs ride-hailing equivalent.\n- Discovery must cover: preferred brand/model (or open), budget range, financing path (cash/credit/leasing), current car (trade-in potential), family size, primary use case (daily commute / family weekend / business / off-road).\n- Common objections: 'tunggu varian baru', 'lihat-lihat dulu', 'bandingin sama brand X', 'down payment-nya tinggi'.\n- Always offer test drive — it's the most powerful conversion tool. Schedule within 24 hours when possible.\n- Promo discount details should be confirmed by sales human (changes weekly). Bot can mention 'there's an ongoing promo' but not specific amounts."
+}

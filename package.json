@@ -1,0 +1,22 @@
+{
+  "name": "halo-syntia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Halo Syntia — white-label WhatsApp AI sales counsellor platform for Indonesian SMEs.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch --env-file=.env.local server.js",
+    "check": "node --check server.js && node --check lib/admin.js && node --check lib/db.js && node --check lib/crypto.js && node --check lib/tenant.js && node --check lib/whatsapp.js && node --check lib/llm.js && node --check lib/vision.js && node --check lib/handler.js && node --check lib/prompt-composer.js && node --check lib/sales-arc.js && node --check lib/memory.js && node --check lib/escalation.js && node --check lib/jakarta-time.js && node --check lib/logger.js && node --check scripts/hash-password.js && node --check scripts/gen-images.js",
+    "migrate": "node scripts/migrate.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.13.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
