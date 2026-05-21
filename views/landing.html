@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Halo Syntia — AI Sales Counselor 24/7 untuk Bisnismu</title>
-  <meta name="description" content="AI Sales Counselor 24/7 untuk SME Indonesia. Trained khusus untuk industrimu — handle lead, jawab pertanyaan, dan close deal di WhatsApp. Trial mulai dari Rp 199.000/bulan." />
-  <meta property="og:title" content="Halo Syntia — AI Sales Counselor 24/7 di WhatsApp" />
+  <title>Halo Syntia — AI Sales Pro 24/7 untuk Bisnismu</title>
+  <meta name="description" content="AI Sales Pro 24/7 untuk SME Indonesia. Trained khusus untuk industrimu — handle lead, jawab pertanyaan, dan close deal di WhatsApp. Trial mulai dari Rp 199.000/bulan." />
+  <meta property="og:title" content="Halo Syntia — AI Sales Pro 24/7 di WhatsApp" />
   <meta property="og:description" content="AI yang trained khusus untuk industri kamu. Handle lead, jawab pertanyaan, close deal — bahkan saat kamu tidur." />
   <meta property="og:image" content="/public/images/hero.jpg" />
   <meta property="og:type" content="website" />
@@ -63,7 +63,7 @@
         AI yang ngerti bisnismu, bukan generic chatbot
       </div>
       <h1 class="text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-tight text-balance">
-        AI Sales Counselor <span class="text-emerald-600">24/7</span><br/>
+        AI Sales Pro <span class="text-emerald-600">24/7</span><br/>
         di WhatsApp Bisnismu.
       </h1>
       <p class="mt-6 text-lg md:text-xl text-slate-600 max-w-xl text-balance">
@@ -94,27 +94,65 @@
         <img src="/public/images/hero.jpg" alt="Pemilik bisnis UKM Indonesia tersenyum sambil pegang HP" class="w-full aspect-[4/3] object-cover" />
       </div>
 
-      <!-- Floating chat card -->
-      <div class="absolute -bottom-6 -left-6 md:-left-10 bg-white rounded-2xl shadow-xl ring-1 ring-slate-900/5 p-4 w-72 floaty">
-        <div class="flex items-center gap-2 pb-3 border-b border-slate-100">
-          <div class="w-9 h-9 rounded-full gradient-emerald flex items-center justify-center text-white font-bold text-sm">S</div>
-          <div>
-            <div class="text-sm font-semibold leading-tight">Syntia</div>
-            <div class="text-[11px] text-emerald-600 flex items-center gap-1">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> online
+      <!-- Floating chat card — rotates across 4 industries -->
+      <div class="absolute -bottom-6 -left-6 md:-left-10 bg-white rounded-2xl shadow-xl ring-1 ring-slate-900/5 p-4 w-72 floaty"
+           x-data="{
+             active: 0,
+             scenarios: [
+               { tag: '🎓 Pendidikan', bubbles: [
+                 { who: 'bot',  text: 'Sore Bu Maya! Anaknya kelas berapa sekarang? 😊' },
+                 { who: 'user', text: 'Kelas 12, mau kuliah di Australia' },
+                 { who: 'bot',  text: 'Mantap, target intake Feb 2027 ya? IELTS udah pegang belum?' },
+               ]},
+               { tag: '🏠 Properti', bubbles: [
+                 { who: 'bot',  text: 'Halo Pak Andi! Lagi cari rumah untuk huni sendiri atau investasi?' },
+                 { who: 'user', text: 'Buat keluarga, target area BSD' },
+                 { who: 'bot',  text: 'Sip, BSD pas banget. Budget Pak di range berapa supaya saya shortlist?' },
+               ]},
+               { tag: '🚗 Otomotif', bubbles: [
+                 { who: 'bot',  text: 'Halo Pak! Lagi cari mobil untuk daily atau family weekend? 🚗' },
+                 { who: 'user', text: 'Family 4 orang, sering ke Bandung' },
+                 { who: 'bot',  text: 'Innova Zenix cocok banget. BBM-nya prefer bensin atau hybrid Pak?' },
+               ]},
+               { tag: '💻 SaaS B2B', bubbles: [
+                 { who: 'bot',  text: 'Halo Kak Rio! Lagi cari CRM untuk tim sales?' },
+                 { who: 'user', text: 'Iya, tim 8 orang masih pakai spreadsheet' },
+                 { who: 'bot',  text: 'Got it. Yang paling bikin frustrating dari spreadsheet sekarang apa?' },
+               ]},
+             ]
+           }"
+           x-init="setInterval(() => active = (active + 1) % scenarios.length, 5000)">
+        <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+          <div class="flex items-center gap-2">
+            <div class="w-9 h-9 rounded-full gradient-emerald flex items-center justify-center text-white font-bold text-sm">S</div>
+            <div>
+              <div class="text-sm font-semibold leading-tight">Syntia</div>
+              <div class="text-[11px] text-emerald-600 flex items-center gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> online
+              </div>
             </div>
           </div>
+          <span class="text-[10px] font-semibold text-slate-500 bg-slate-100 rounded-full px-2 py-1" x-text="scenarios[active].tag"></span>
         </div>
-        <div class="mt-3 space-y-2 text-sm">
-          <div class="bg-slate-100 text-slate-800 rounded-2xl rounded-tl-sm px-3 py-2 max-w-[85%] chat-bubble" style="animation-delay:.2s">
-            Sore Bu Maya! Anaknya kelas berapa sekarang? 😊
+
+        <template x-for="(scenario, i) in scenarios" :key="i">
+          <div x-show="active === i" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0" x-transition:enter-end="opacity-100" class="mt-3 space-y-2 text-sm">
+            <template x-for="(b, j) in scenario.bubbles" :key="j">
+              <div :class="b.who === 'bot'
+                  ? 'bg-slate-100 text-slate-800 rounded-2xl rounded-tl-sm px-3 py-2 max-w-[85%] chat-bubble'
+                  : 'bg-emerald-500 text-white rounded-2xl rounded-tr-sm px-3 py-2 max-w-[85%] ml-auto chat-bubble'"
+                   :style="`animation-delay:${0.2 + j * 0.6}s`"
+                   x-text="b.text"></div>
+            </template>
           </div>
-          <div class="bg-emerald-500 text-white rounded-2xl rounded-tr-sm px-3 py-2 max-w-[85%] ml-auto chat-bubble" style="animation-delay:.8s">
-            Kelas 12, mau kuliah di Australia
-          </div>
-          <div class="bg-slate-100 text-slate-800 rounded-2xl rounded-tl-sm px-3 py-2 max-w-[85%] chat-bubble" style="animation-delay:1.4s">
-            Mantap, target intake Feb 2027 ya? IELTS udah pegang belum?
-          </div>
+        </template>
+
+        <div class="mt-3 flex items-center justify-center gap-1.5 pt-2 border-t border-slate-100">
+          <template x-for="(_, i) in scenarios" :key="i">
+            <button @click="active = i"
+                    :class="active === i ? 'bg-emerald-500 w-5' : 'bg-slate-300 hover:bg-slate-400 w-1.5'"
+                    class="h-1.5 rounded-full transition-all"></button>
+          </template>
         </div>
       </div>
 
@@ -226,7 +264,7 @@
   <div class="text-center max-w-2xl mx-auto">
     <p class="text-emerald-600 font-semibold uppercase text-xs tracking-widest mb-3">Fitur</p>
     <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-balance">
-      Bukan chatbot biasa.<br/>Ini sales counselor senior.
+      Bukan chatbot biasa.<br/>Ini AI sales senior.
     </h2>
   </div>
 
@@ -446,7 +484,7 @@
     <template x-for="(item, i) in [
       { q: 'Apakah saya perlu nomor WhatsApp khusus?', a: 'Iya, kamu butuh WhatsApp Business Cloud API number (bukan WA Business biasa). Tim kami bantu setup di Meta Business Manager — proses ~1-3 hari kerja. Setup ini included di onboarding fee.' },
       { q: 'Berapa lama sampai bisa live?', a: '7 hari dari setup payment. Hari 1: onboarding call. Hari 2-5: training AI. Hari 6-7: fine-tuning + connect WhatsApp. Hari 8: live di nomor kamu.' },
-      { q: 'Apa beda Halo Syntia sama chatbot biasa?', a: 'Halo Syntia adalah AI counselor yang trained khusus untuk industrimu — bukan rule-based chatbot. Dia ngerti sales arc, mirroring, dan punya memory per customer. Customer chat hari ini, balik lagi minggu depan — Syntia inget semua konteksnya.' },
+      { q: 'Apa beda Halo Syntia sama chatbot biasa?', a: 'Halo Syntia adalah AI sales senior yang trained khusus untuk industrimu — bukan rule-based chatbot. Dia ngerti sales arc, mirroring, dan punya memory per customer. Customer chat hari ini, balik lagi minggu depan — Syntia inget semua konteksnya.' },
       { q: 'Bagaimana kalau AI salah jawab?', a: 'Dashboard kamu nunjukin semua percakapan real-time. Kalau ada yang salah, kamu intervene langsung dari WhatsApp staff kamu. Kami juga punya weekly review 4 minggu pertama untuk fine-tune prompts.' },
       { q: 'Apakah datanya aman?', a: 'Iya. Data di hosting di Railway (US-East), encrypted at rest + in transit. WhatsApp token di-encrypt AES-256-GCM. Kami nggak share data antar tenant. Kami nggak training AI dari data kamu untuk customer lain.' },
       { q: 'Kalau saya cancel, datanya gimana?', a: 'Data kamu (percakapan, customer list) kamu bisa export ke CSV. Setelah cancel + 30 hari grace period, data dihapus permanen dari server kami.' },
@@ -529,7 +567,7 @@
         </span>
         <span><span class="text-emerald-400">Halo</span> Syntia</span>
       </div>
-      <p class="text-xs">AI Sales Counselor untuk SME Indonesia.</p>
+      <p class="text-xs">AI Sales Pro untuk SME Indonesia.</p>
     </div>
     <div class="text-sm">
       <a href="mailto:halo@syntegra.co.id" class="hover:text-white">halo@syntegra.co.id</a><br/>
