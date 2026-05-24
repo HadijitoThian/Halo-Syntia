@@ -15,6 +15,7 @@ import { parseInboundEntry, normalizeInboundMessage } from './lib/whatsapp.js';
 import { pool, countActiveTenants, createDemoRequest } from './lib/db.js';
 import { handleInboundMessage } from './lib/handler.js';
 import { registerAdminRoutes } from './lib/admin.js';
+import { registerAppRoutes } from './lib/app-routes.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = parseInt(process.env.PORT || '3000', 10);
@@ -100,14 +101,19 @@ app.post('/webhook', (req, res) => {
   });
 });
 
-// ---------- Admin routes (registered from lib/admin.js) -------------------
+// ---------- Admin routes (Syntegra super-admin) ---------------------------
 
 registerAdminRoutes(app);
+
+// ---------- App routes (tenant client dashboard) --------------------------
+
+registerAppRoutes(app);
 
 // ---------- 404 ------------------------------------------------------------
 
 app.use((req, res) => {
   if (req.path.startsWith('/admin')) return res.redirect('/admin/login');
+  if (req.path.startsWith('/app')) return res.redirect('/app/login');
   res.status(404).send('Not found');
 });
 
