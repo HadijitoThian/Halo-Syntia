@@ -562,7 +562,7 @@
 
 <!-- ============================== FOOTER ============================== -->
 <footer class="bg-slate-950 text-slate-400 py-10">
-  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 items-center">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
     <div>
       <div class="flex items-center gap-2 font-extrabold text-xl text-white mb-1">
         <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg gradient-emerald text-white">
@@ -572,13 +572,20 @@
       </div>
       <p class="text-xs">AI Sales Pro untuk SME Indonesia.</p>
     </div>
-    <div class="text-sm">
-      <a href="mailto:halo@syntegra.co.id" class="hover:text-white">halo@syntegra.co.id</a><br/>
-      <a href="https://syntegra.co.id" class="hover:text-white">syntegra.co.id</a>
+    <div class="text-sm space-y-1">
+      <div class="text-xs uppercase tracking-widest text-slate-500 font-bold mb-1">Kontak</div>
+      <a href="mailto:halo@syntegra.co.id" class="block hover:text-white">halo@syntegra.co.id</a>
+      <a href="https://syntegra.co.id" class="block hover:text-white">syntegra.co.id</a>
+      <a href="/app/login" class="block hover:text-white">Login dashboard tenant</a>
     </div>
-    <div class="text-xs md:text-right">
-      &copy; <span id="y"></span> Halo Syntia. Made with 💚 by Syntegra. Jakarta, Indonesia.
+    <div class="text-sm space-y-1">
+      <div class="text-xs uppercase tracking-widest text-slate-500 font-bold mb-1">Legal</div>
+      <a href="/terms" class="block hover:text-white">Syarat &amp; Ketentuan</a>
+      <a href="/privacy" class="block hover:text-white">Kebijakan Privasi</a>
     </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-6 mt-8 pt-6 border-t border-slate-800 text-xs text-center">
+    &copy; <span id="y"></span> Halo Syntia. Made with 💚 by Syntegra. Jakarta, Indonesia.
   </div>
 </footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kebijakan Privasi · Halo Syntia</title>
+  <meta name="description" content="Kebijakan Privasi Halo Syntia. UU PDP compliant." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>body{font-family:'Inter',ui-sans-serif,system-ui,sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<header class="border-b border-slate-200 bg-white">
+  <div class="max-w-3xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="/" class="font-extrabold text-xl"><span class="text-emerald-600">Halo</span> Syntia</a>
+    <a href="/" class="text-sm text-slate-500 hover:text-slate-900">← Beranda</a>
+  </div>
+</header>
+
+<main class="max-w-3xl mx-auto px-6 py-12">
+  <p class="text-xs uppercase tracking-widest text-emerald-600 font-bold mb-2">Legal</p>
+  <h1 class="text-4xl font-extrabold mb-4">Kebijakan Privasi</h1>
+  <p class="text-sm text-slate-500 mb-10">Terakhir diperbarui: 22 Mei 2026 · Patuh UU No. 27 Tahun 2022 (UU PDP)</p>
+
+  <article class="space-y-6 text-slate-700 leading-relaxed">
+
+    <p>Kebijakan ini menjelaskan bagaimana <strong>Syntegra</strong> ("Kami") mengumpulkan, menggunakan, menyimpan, dan melindungi data pribadi dalam platform <strong>Halo Syntia</strong> ("Layanan").</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">1. Pengendali Data</h2>
+    <p><strong>Syntegra</strong>, beralamat di Jakarta, Indonesia. Kontak: <a href="mailto:halo@syntegra.co.id" class="text-emerald-600 font-semibold">halo@syntegra.co.id</a>.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">2. Data yang Kami Kumpulkan</h2>
+    <h3 class="font-bold text-lg mt-4 mb-2">Data Tenant (bisnis pelanggan)</h3>
+    <ul class="list-disc pl-6 space-y-1">
+      <li>Informasi bisnis: nama, alamat, jam operasional, kontak</li>
+      <li>Kredensial WhatsApp Business Cloud API (token dienkripsi AES-256-GCM)</li>
+      <li>Knowledge pack, sales scripts, objection handlers (konten teks Markdown)</li>
+      <li>Staff directory (nama, role, area, nomor telepon staff)</li>
+      <li>Data login dashboard: email, password (hash bcrypt), nama, role</li>
+    </ul>
+
+    <h3 class="font-bold text-lg mt-4 mb-2">Data End-User (customer Tenant)</h3>
+    <ul class="list-disc pl-6 space-y-1">
+      <li>Nomor WhatsApp</li>
+      <li>Nama (jika dishare oleh customer)</li>
+      <li>Isi percakapan (text, gambar, dokumen yang dikirim ke nomor Tenant)</li>
+      <li>Profil yang diekstrak otomatis dari percakapan (misal: kelas, target negara, budget, area, family size)</li>
+      <li>Status lead: lead / qualified / customer / churned</li>
+      <li>Metadata: timestamp, language preference</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">3. Tujuan Penggunaan Data</h2>
+    <ul class="list-disc pl-6 space-y-1">
+      <li>Menyediakan Layanan AI sales assistant (generasi balasan, routing, eskalasi)</li>
+      <li>Menampilkan history percakapan ke Tenant melalui dashboard</li>
+      <li>Mengukur kinerja Layanan (jumlah lead, conversion rate, response time)</li>
+      <li>Komunikasi operasional (billing, downtime, fitur baru)</li>
+      <li>Compliance hukum bila diminta oleh otoritas berwenang</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">4. Dasar Hukum Pemrosesan (UU PDP Pasal 20)</h2>
+    <ul class="list-disc pl-6 space-y-1">
+      <li><strong>Pelaksanaan kontrak</strong>: Layanan tidak bisa berjalan tanpa data Tenant</li>
+      <li><strong>Persetujuan</strong>: End-User memulai percakapan dengan mengirim pesan ke nomor Tenant; ini dianggap sebagai consent untuk pemrosesan</li>
+      <li><strong>Kepentingan sah</strong>: keamanan platform, anti-fraud, dan analitik agregat</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">5. Pembagian Data ke Pihak Ketiga</h2>
+    <p>Kami mengirim subset data ke penyedia AI untuk generasi balasan:</p>
+    <ul class="list-disc pl-6 space-y-1">
+      <li><strong>DeepSeek</strong> (model bahasa text) — menerima: system prompt tenant, riwayat percakapan, isi pesan terbaru. Kebijakan: <a href="https://platform.deepseek.com" class="text-emerald-600">platform.deepseek.com</a></li>
+      <li><strong>Google AI (Gemini)</strong> (model vision) — menerima: gambar/PDF yang customer kirim untuk OCR. Kebijakan: <a href="https://ai.google.dev" class="text-emerald-600">ai.google.dev</a></li>
+      <li><strong>Meta WhatsApp Business Cloud API</strong> — semua message inbound/outbound melewati infrastruktur Meta. Kebijakan: <a href="https://www.whatsapp.com/legal" class="text-emerald-600">whatsapp.com/legal</a></li>
+      <li><strong>Railway</strong> (hosting + Postgres) — menyimpan database operasional</li>
+    </ul>
+    <p>Kami <strong>tidak menjual</strong> data ke pihak ketiga manapun. Kami <strong>tidak membagikan</strong> data antar Tenant.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">6. Penyimpanan &amp; Keamanan</h2>
+    <ul class="list-disc pl-6 space-y-1">
+      <li><strong>Lokasi server</strong>: Railway (region US-East). Untuk Enterprise tier, opsi Indonesia data residency tersedia by request.</li>
+      <li><strong>Encryption at rest</strong>: WhatsApp access token dienkripsi AES-256-GCM. Password disimpan sebagai bcrypt hash.</li>
+      <li><strong>Encryption in transit</strong>: TLS 1.2+ untuk semua API call (Meta, DeepSeek, Gemini, dashboard).</li>
+      <li><strong>Access control</strong>: setiap query database wajib filter <code>tenant_id</code>. Cross-tenant leak adalah pelanggaran yang ditangani serius.</li>
+      <li><strong>Logging</strong>: log operasional tidak menyimpan token, password, atau API key (auto-redacted).</li>
+      <li><strong>Backup</strong>: backup harian otomatis oleh Railway, retention 7-30 hari.</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">7. Retention &amp; Penghapusan</h2>
+    <ul class="list-disc pl-6 space-y-1">
+      <li><strong>Percakapan aktif</strong>: disimpan selama Tenant berlangganan</li>
+      <li><strong>Setelah Tenant cancel</strong>: data dipertahankan 30 hari (grace period untuk export), lalu dihapus permanen</li>
+      <li><strong>Demo request</strong>: disimpan maks 12 bulan, kemudian dihapus bila tidak dikonversi</li>
+      <li><strong>Backup</strong>: ikut dihapus dalam siklus rotasi 30 hari setelah penghapusan utama</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">8. Hak Subjek Data (UU PDP Pasal 5-10)</h2>
+    <p>Setiap subjek data berhak untuk:</p>
+    <ul class="list-disc pl-6 space-y-1">
+      <li><strong>Akses</strong>: meminta salinan data pribadi yang Kami simpan</li>
+      <li><strong>Koreksi</strong>: memperbaiki data yang tidak akurat</li>
+      <li><strong>Penghapusan</strong>: meminta penghapusan data ("right to be forgotten")</li>
+      <li><strong>Pembatasan</strong>: meminta pemrosesan data dibatasi</li>
+      <li><strong>Portabilitas</strong>: meminta data dalam format yang dapat dipindah (CSV)</li>
+      <li><strong>Penarikan persetujuan</strong>: kapan saja, untuk pemrosesan berbasis consent</li>
+    </ul>
+    <p>Permintaan: email ke <a href="mailto:halo@syntegra.co.id" class="text-emerald-600 font-semibold">halo@syntegra.co.id</a>. Kami menanggapi dalam <strong>30 hari kerja</strong>.</p>
+    <p><strong>Catatan untuk End-User</strong>: bila Anda customer dari sebuah bisnis yang memakai Halo Syntia dan ingin data Anda dihapus dari percakapan mereka, hubungi bisnis tersebut langsung; mereka adalah pengendali data primer untuk percakapan Anda.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">9. Cookies</h2>
+    <p>Layanan menggunakan cookie sesi untuk autentikasi dashboard (<code>admin_jwt</code>, <code>app_jwt</code>). Cookie ini bersifat HttpOnly + SameSite=Lax + Secure (di production) dan kedaluwarsa dalam 12 jam. Tidak ada cookie pelacakan iklan.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">10. Transfer Internasional</h2>
+    <p>Sebagian data diproses di server di luar Indonesia (Railway US-East; DeepSeek/Gemini global). Transfer ini didasarkan pada Pasal 56 UU PDP (kepentingan sah pengoperasian Layanan, dengan standar perlindungan yang setara).</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">11. Anak-anak</h2>
+    <p>Layanan tidak ditujukan untuk anak di bawah 13 tahun. Bila Tenant beroperasi di industri pendidikan dan inquirer adalah orang tua yang menanyakan untuk anak, pemrosesan data anak hanya berlangsung sebagai bagian dari profil inquirer (parent) dan ditangani dengan kehati-hatian sesuai standar Tenant.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">12. Pelanggaran Data</h2>
+    <p>Bila terjadi pelanggaran data yang dapat menimbulkan risiko material, Kami akan memberitahu Tenant dan otoritas yang berwenang dalam <strong>72 jam</strong> sejak diketahui, sesuai Pasal 46 UU PDP.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">13. Perubahan Kebijakan</h2>
+    <p>Kebijakan ini dapat diubah. Perubahan material diberitahukan via email atau dashboard. Tanggal "Terakhir diperbarui" di atas selalu mencerminkan versi aktif.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-3">14. Kontak Pejabat Pelindungan Data</h2>
+    <p>Untuk pertanyaan privasi atau menjalankan hak subjek data:</p>
+    <p>
+      <strong>Email</strong>: <a href="mailto:halo@syntegra.co.id" class="text-emerald-600 font-semibold">halo@syntegra.co.id</a><br/>
+      <strong>Subject line</strong>: "Data Privacy Request"
+    </p>
+
+  </article>
+</main>
+
+<footer class="border-t border-slate-200 mt-16">
+  <div class="max-w-3xl mx-auto px-6 py-8 text-xs text-slate-500 flex flex-wrap gap-4 justify-between">
+    <div>&copy; 2026 Halo Syntia · Syntegra</div>
+    <div class="flex gap-4">
+      <a href="/terms" class="hover:text-slate-700">Syarat &amp; Ketentuan</a>
+      <a href="/privacy" class="hover:text-slate-700">Kebijakan Privasi</a>
+      <a href="mailto:halo@syntegra.co.id" class="hover:text-slate-700">halo@syntegra.co.id</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

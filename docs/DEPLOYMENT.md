@@ -48,8 +48,9 @@ In the service settings → **Variables** tab, add:
 | `GEMINI_API_KEY` | from https://aistudio.google.com |
 | `GEMINI_MODEL` | `gemini-2.5-flash` |
 | `WEBHOOK_VERIFY_TOKEN` | random string (paste this same value into Meta later) |
-| `PLATFORM_WHATSAPP_PHONE_ID` | optional — for admin alerts |
-| `PLATFORM_WHATSAPP_TOKEN` | optional — for admin alerts |
+| `META_APP_SECRET` | **REQUIRED in production** — App Secret from Meta Developer Console → Settings → Basic. Used to verify HMAC-SHA256 signature on every webhook POST. Without it, anyone with the webhook URL can spoof inbound messages. |
+| `PLATFORM_WHATSAPP_PHONE_ID` | dedicated Halo Syntia number for admin alerts (demo-request → your WhatsApp). Optional but recommended. |
+| `PLATFORM_WHATSAPP_TOKEN` | access token for the above. Encrypted nowhere — kept in Railway env only. |
 
 > ⚠️ **`DATABASE_URL` is injected automatically** by Railway when you reference the Postgres plugin. Do not set it manually.
 
@@ -98,6 +99,32 @@ For each tenant: their phone number is registered separately in Meta Business Ma
 
 - Railway Postgres has automatic daily backups (retained 7 days on Hobby, 30 days on Pro)
 - Manual export: `railway connect Postgres` then `pg_dump > backup-YYYY-MM-DD.sql`
+
+## Security hardening (already enforced)
+
+### Webhook signature verification
+Every `POST /webhook` checks the `X-Hub-Signature-256` header against HMAC-SHA256 of the raw body, keyed by `META_APP_SECRET`. In production (`NODE_ENV=production`), missing secret = 500 error. In dev, missing secret logs a warning and skips the check.
+
+If you see `meta_signature.invalid` in logs in production, the most common causes are:
+- `META_APP_SECRET` env var doesn't match the App Secret in Meta Developer console (rotate one, mismatch happens)
+- Someone is actively trying to spoof your webhook URL (good — we blocked them)
+
+### Rate limits
+In-memory sliding window, per IP per endpoint. Resets on Railway redeploy.
+
+| Endpoint | Window | Max requests |
+|---|---|---|
+| `POST /demo-request` | 10 min | 5 |
+| `POST /admin/login` | 10 min | 10 |
+| `POST /app/login` | 10 min | 10 |
+
+Excess returns `429 Too Many Requests` with `Retry-After` header.
+
+### Multi-tenant isolation
+Every `lib/db.js` helper takes `tenantId` as the first argument. Every `/app/*` and `/admin/tenants/:id/*` route extracts tenant ID from JWT or URL, NOT from request body. Direct DB enforcement: child tables have FK on `tenant_id` with `on delete cascade`.
+
+### Token encryption
+WhatsApp access tokens are AES-256-GCM encrypted at rest. `ENCRYPTION_KEY` must be 64 hex chars (32 bytes). **Losing this key permanently bricks all tenant tokens.** Back it up in a password manager + offline copy.
 
 ## Monitoring
 

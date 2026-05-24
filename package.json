@@ -10,7 +10,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch --env-file=.env.local server.js",
-    "check": "node --check server.js && node --check lib/admin.js && node --check lib/app-auth.js && node --check lib/app-routes.js && node --check lib/db.js && node --check lib/crypto.js && node --check lib/tenant.js && node --check lib/whatsapp.js && node --check lib/llm.js && node --check lib/vision.js && node --check lib/handler.js && node --check lib/prompt-composer.js && node --check lib/sales-arc.js && node --check lib/memory.js && node --check lib/escalation.js && node --check lib/jakarta-time.js && node --check lib/logger.js && node --check scripts/hash-password.js && node --check scripts/gen-images.js",
+    "check": "node --check server.js && node --check lib/admin.js && node --check lib/admin-notify.js && node --check lib/app-auth.js && node --check lib/app-routes.js && node --check lib/db.js && node --check lib/crypto.js && node --check lib/tenant.js && node --check lib/whatsapp.js && node --check lib/llm.js && node --check lib/vision.js && node --check lib/handler.js && node --check lib/prompt-composer.js && node --check lib/sales-arc.js && node --check lib/memory.js && node --check lib/escalation.js && node --check lib/jakarta-time.js && node --check lib/logger.js && node --check lib/meta-signature.js && node --check lib/rate-limit.js && node --check scripts/hash-password.js && node --check scripts/gen-images.js",
     "migrate": "node scripts/migrate.js"
   },
   "dependencies": {
