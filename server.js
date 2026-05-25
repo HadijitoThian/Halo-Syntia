@@ -11,9 +11,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { logger } from './lib/logger.js';
-import { resolveTenant } from './lib/tenant.js';
+import { resolveTenant, invalidateTenantCache } from './lib/tenant.js';
 import { parseInboundEntry, normalizeInboundMessage } from './lib/whatsapp.js';
-import { pool, countActiveTenants, createDemoRequest } from './lib/db.js';
+import { pool, countActiveTenants, createDemoRequest, markTenantSetupPaid } from './lib/db.js';
+import { verifyNotification, isPaidNotification, parseTenantIdFromOrderId } from './lib/midtrans.js';
 import { handleInboundMessage } from './lib/handler.js';
 import { registerAdminRoutes } from './lib/admin.js';
 import { registerAppRoutes } from './lib/app-routes.js';
@@ -69,6 +70,37 @@ app.post('/webhook',
 app.use(express.json({ limit: '2mb' }));
 app.use(express.urlencoded({ extended: true, limit: '1mb' }));
 app.use('/public', express.static(path.join(__dirname, 'public'), { maxAge: '7d' }));
+
+// ---------- Midtrans payment notification ----------------------------------
+// Receives notifications ONLY for invoices this app created (per-transaction
+// X-Override-Notification). Signature is verified against MIDTRANS_SERVER_KEY.
+app.post('/midtrans/notify', (req, res) => {
+  const body = req.body || {};
+  if (!verifyNotification(body)) {
+    logger.warn('midtrans.notify.bad_signature', { order_id: body.order_id });
+    return res.sendStatus(403);
+  }
+  res.sendStatus(200); // ack immediately; Midtrans only needs a 200
+
+  setImmediate(async () => {
+    const tenantId = parseTenantIdFromOrderId(body.order_id);
+    if (!tenantId) {
+      logger.warn('midtrans.notify.unknown_order', { order_id: body.order_id });
+      return;
+    }
+    if (!isPaidNotification(body)) {
+      logger.info('midtrans.notify.status', { tenant_id: tenantId, order_id: body.order_id, status: body.transaction_status });
+      return;
+    }
+    try {
+      await markTenantSetupPaid(tenantId);
+      invalidateTenantCache();
+      logger.info('midtrans.notify.paid', { tenant_id: tenantId, order_id: body.order_id });
+    } catch (err) {
+      logger.error('midtrans.notify.error', { tenant_id: tenantId, error: err.message });
+    }
+  });
+});
 
 // ---------- Health ---------------------------------------------------------
 

@@ -20,7 +20,8 @@ Agenda:
 - Expects bot to do compliance/legal work (not our scope)
 
 ### 2. Setup payment
-- Send invoice for **Rp 2.500.000** via Midtrans payment link or bank transfer
+- Generate the **Rp 2.500.000** setup invoice from Admin → tenant page → **Generate payment link** (Midtrans Snap), then send the link via WhatsApp. Bank transfer remains a fallback.
+- The Midtrans notification auto-marks the tenant `setup_paid_at` + `status = active` once paid (per-transaction `X-Override-Notification`, so other Midtrans apps are unaffected).
 - Don't start work until paid
 - This covers: onboarding session, WhatsApp registration assistance, initial knowledge pack training, 2 weeks fine-tuning
 
